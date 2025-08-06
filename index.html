@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./stylee.css">
+</head>
+<body>
+    <div class="phone-container">
+        <!-- Theme Toggle Button -->
+        <div class="theme-toggle-container">
+            <div class="title"><h2>Calculator</h2></div>
+            <button class="theme-toggle" onclick="toggleTheme()">
+                <span class="sun-icon">☀</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+        </div>
+    <div class="phone-container">
+        <!-- Display -->
+        <div class="display" id="result"></div>
+        <!-- Calculator Keypad -->
+        <div class="keypad">
+            <div class="keypad-grid">
+                <button class="calc-btn btn-operator" onclick="clearResult()">CRL</button>
+                <button class="calc-btn btn-operator" onclick="deletechar()">DEL</button>
+                <button class="calc-btn btn-operator" onclick="appendToResult('/')">÷</button>
+                <button class="calc-btn btn-operator"onclick="appendToResult('%')">%</button>
+                <button class="calc-btn btn-number" onclick="appendToResult('7')">7</button>
+                <button class="calc-btn btn-number" onclick="appendToResult('8')">8</button>
+                <button class="calc-btn btn-number" onclick="appendToResult('9')">9</button>
+                <button class="calc-btn btn-operator" onclick="appendToResult('+')">+</button>
+                <button class="calc-btn btn-number" onclick="appendToResult('4')">4</button>
+                <button class="calc-btn btn-number" onclick="appendToResult('5')">5</button>
+                <button class="calc-btn btn-number" onclick="appendToResult('6')">6</button>
+                <button class="calc-btn btn-operator" onclick="appendToResult('*')">x</button>
+                <button class="calc-btn btn-number" onclick="appendToResult('1')">1</button>
+                <button class="calc-btn btn-number" onclick="appendToResult('2')">2</button>
+                <button class="calc-btn btn-number" onclick="appendToResult('3')">3</button>
+                <button class="calc-btn btn-operator" onclick="appendToResult('-')">−</button>
+                <button class="calc-btn btn-number"onclick="appendToResult('0')">0</button>
+                <button class="calc-btn btn-number"onclick="appendToResult('0')">00</button>
+                <button class="calc-btn btn-number" onclick="appendToResult('.')">.</button>
+                <button class="calc-btn btn-operator" onclick="calc()">=</button>
+            </div>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
